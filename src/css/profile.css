@@ -1,0 +1,103 @@
+.profile-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 90vh;
+  padding: 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.basic-info{
+  width: 50%;
+  height: 80vh;
+  font-size: 30px;
+}
+
+.user-post {
+  border: 3px solid black;
+  border-radius:10px ;
+  justify-items: center;
+  width: 50%;
+  height: 80vh;
+  overflow-y: auto;
+}
+
+.user-post > h2{
+  font-size: 40px;
+}
+
+.prfl-post {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+  max-height: 500px;
+  height: 100%;
+  width: 80%;
+  font-size: 20px;
+  box-shadow: 1px 1px 20px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  border-radius: 0 0 10px 10px;
+  margin-block: 20px;
+}
+
+
+.prfl-post > .prfl-title{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  height: 20%;
+  width: 100%;
+  background-color: rgb(31, 243, 88);
+  color: white;
+  font-size: 40px;
+}
+
+ .prfl-post > .prfl-post_text{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  height: 50%;
+  padding-inline: 10px;
+  font-size: 30px;
+}
+
+.prfl-post > .prfl-username{
+  color: white;
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 20%;
+  width: 100%;
+  padding: 10px;
+  background-color: rgb(31, 243, 88);
+  border-radius: 0 0 10px 10px;
+  font-size: 30px;
+}
+
+.prfl-likes{
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.changePassBtn{
+  font-size: 20px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: rgb(54, 210, 54);
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 5px;
+  transition: background-color 0.6s ease, transform 0.7s ease;
+}
+
+.changePassBtn:hover{
+  background-color: rgb(54, 210, 54, 0.8);
+}
+
+.changePassBtn:active{
+  transform: scale(0.90);
+}
